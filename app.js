@@ -111,6 +111,8 @@
     f5_p: 'Dinámicas familiares multiculturales y de primera generación, estrés bicultural, expectativas y desarrollo de identidad.',
     f6_h4: 'Universidad y Adultos Jóvenes (18–26)',
     f6_p: 'Transición a la universidad, agotamiento académico, independencia y continuidad psiquiátrica en todo California.',
+    focus_bridge:
+      '¿No está seguro de si las necesidades de su hijo o adolescente entran en estas categorías? Podemos conversarlo sin compromiso en una <a href="#contact">llamada introductoria gratuita de 15 minutos</a>.',
 
     s3_eyebrow: '03 / Conozca a la Dra. Pena',
     s3_h2: 'Rigor académico unido a calidez, humildad cultural y conexión humana.',
@@ -227,7 +229,7 @@
     s8_eyebrow: '08 / Inicie una Conversación',
     s8_h2: 'Solicite una llamada introductoria gratuita de 15 minutos.',
     s8_lead:
-      'Escriba mediante el formulario o los datos directos a continuación. Cada consulta se revisa personalmente y normalmente recibe respuesta en uno a dos días hábiles.',
+      'Escriba mediante el formulario o los datos directos a continuación. Las llamadas introductorias suelen estar disponibles en pocos días y las evaluaciones iniciales en una a dos semanas.',
     contact_doc_note:
       'Cada mensaje de padres, jóvenes y colegas es revisado directamente por la <strong>Dra. Johana Pena</strong>, nunca por un centro de llamadas impersonal.',
     cd_area_dt: 'Área de Atención',
@@ -235,8 +237,11 @@
       'West Los Angeles (sirviendo a Brentwood, Santa Monica, Westwood, Beverly Hills y el Gran Los Ángeles)<br>Telemedicina segura en todo California',
     cd_email_dt: 'Correo Directo',
     cd_phone_dt: 'Teléfono del Consultorio',
-    cd_lang_dt: 'Idiomas',
-    cd_lang_dd: 'Inglés y Español (Atención bilingüe)',
+    cd_hours_dt: 'Horario e Idiomas',
+    cd_hours_dd: 'Solo con cita previa · Inglés y Español (Atención bilingüe)',
+    existing_title: 'Pacientes Actuales',
+    existing_desc: 'Gestione citas, formularios y mensajes seguros a través del Portal de Pacientes HIPAA.',
+    portal_btn: 'Portal de Pacientes',
     crisis_h3: 'Aviso de Privacidad y Emergencias',
     crisis_p:
       'Por su privacidad, evite incluir antecedentes clínicos confidenciales o situaciones urgentes en este formulario. En caso de emergencia médica o psiquiátrica, llame al <strong>911</strong>, acuda a urgencias o comuníquese al <strong>988</strong> (disponible 24/7 en español).',
@@ -267,7 +272,8 @@
     footer_creds: 'Licencia Médica de California #A189082 · NPI 1326789801',
     ft_col1: 'Práctica',
     ft_col2: 'Guías Clínicas',
-    ft_privacy: 'Privacidad y Estimación de Buena Fe',
+    ft_privacy: 'Privacidad, HIPAA y Estimación de Buena Fe',
+    ft_openpay: 'Aviso Open Payments (CA AB 1278) y Accesibilidad',
     ft_legal:
       '&copy; <span id="current-year">2026</span> Johana Pena, MD. Todos los derechos reservados. La información de este sitio es educativa y no establece una relación médico-paciente.',
     ft_crisis: 'Emergencias: Llame al 911 o llame/envíe mensaje al 988 (Línea de Crisis 24/7 en español).',

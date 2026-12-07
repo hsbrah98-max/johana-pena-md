@@ -26,9 +26,9 @@
 2. **Submit to BOTH Google Search Console AND Bing Webmaster Tools:**
    - Submit `sitemap.xml` to **Google Search Console** (drives Google Search + Google AI Overviews).
    - Submit `sitemap.xml` to **Bing Webmaster Tools** + enable **IndexNow** (critical: **ChatGPT Search and Copilot heavily rely on Bing's index!**).
-3. **Wire Live Intake & HIPAA Workflow:**
-   - Set up **SimplePractice**, **Spruce Health**, or **Luminello/Charm** for HIPAA scheduling, portal messaging, and superbills.
-   - Replace `office@johanapenamd.com`, `(310) 555-0194`, the header `Patient Portal` link, and point `#consultation-form` to Formspree (non-PHI inquiry only) or swap the CTA straight to her SimplePractice booking/inquiry widget.
+3. **Wire Live Intake & HIPAA Workflow (Matches Top Westside UCLA Peers like Dr. Ellen Charles):**
+   - Set up **SimplePractice** (`yourname.clientsecure.me` — used by Dr. Ellen Charles in Santa Monica and most solo Westside UCLA psychiatrists) for HIPAA Patient Portal, intake forms, telehealth, and automated superbills.
+   - Replace `office@johanapenamd.com`, `(310) 555-0194`, the Existing Patients `Patient Portal` button in `#contact`, and point `#consultation-form` to Formspree (non-PHI inquiry only) or link straight to SimplePractice booking.
 
 ---
 

@@ -268,6 +268,17 @@ a:hover {
   transform: translateY(1px);
 }
 
+.btn-outline {
+  background: transparent;
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.btn-outline:hover {
+  background: var(--accent);
+  color: var(--surface);
+}
+
 .btn-sm {
   padding: 0.62rem 1.15rem;
   min-block-size: 42px;
@@ -920,6 +931,14 @@ dialog.nav-dialog::backdrop {
 .focus-item p {
   font-size: 0.92rem;
   line-height: 1.64;
+}
+
+.focus-bridge {
+  margin-block: 2.25rem 0;
+  padding-block-start: 1.5rem;
+  border-block-start: 1px solid var(--rule);
+  font-size: 0.96rem;
+  color: var(--ink-secondary);
 }
 
 /* ==========================================================================
@@ -1599,6 +1618,36 @@ dialog.nav-dialog::backdrop {
 .crisis-box p {
   font-size: 0.87rem;
   line-height: 1.62;
+}
+
+.existing-patient-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem 1.25rem;
+  margin-block-end: 1.25rem;
+  padding: 1.15rem 1.35rem;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm);
+}
+
+.existing-title {
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--clay);
+  margin-block-end: 0.2rem;
+}
+
+.existing-desc {
+  font-size: 0.87rem;
+  line-height: 1.5;
+  margin: 0;
+  max-inline-size: 32ch;
 }
 
 .contact-form-wrap {
