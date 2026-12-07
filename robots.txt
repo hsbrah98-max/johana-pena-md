@@ -1,0 +1,35 @@
+# Search Engine & AI Answer Engine Crawl Policy — Johana Pena, MD
+User-agent: *
+Allow: /
+
+# Explicitly welcome major search and AI answer-engine bots
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://johanapenamd.com/sitemap.xml
+# LLMs context index: https://johanapenamd.com/llms.txt
+# Complete LLMs dossier: https://johanapenamd.com/llms-full.txt
