@@ -10,12 +10,17 @@ Dr. Johana Pena, MD is a California-licensed physician (Medical Board of Califor
 - **Medical School:** Michigan State University College of Human Medicine (MD).
 - **Undergraduate & Post-Baccalaureate:** University of California, Berkeley; University of California, Davis.
 - **Hometown:** Oakland, California.
-- **Public Verification Sources:** UCLA Child & Adolescent Psychiatry Fellowship Roster (capfellowship.semel.ucla.edu/fellows/), UCLA PCFA Board of Directors (pcfala.com), NPI Registry (1326789801), Medical Board of California (#A189082).
+- **Public Verification & Press Sources:**
+  - UCLA Child & Adolescent Psychiatry Fellowship Roster: https://capfellowship.semel.ucla.edu/fellows/
+  - UCLA Psychiatric Clinical Faculty Association (PCFA) Board of Directors: https://www.pcfala.com/
+  - CMS NPI Registry (1326789801): https://npiregistry.cms.hhs.gov/provider-view/1326789801
+  - The Washington Post Feature (2021): https://www.washingtonpost.com/lifestyle/2021/10/15/johana-cristina-pena-custodian-medical-student/
+  - Medical Board of California License: #A189082
 
 ## Patient Population & Scope of Practice
 - **Ages Served:** Children (ages 6 and older), adolescents (13–17), and transitional-age young adults (ages 18–26), plus dedicated parent consultation and family-systems guidance.
 - **Languages:** Bilingual care in English and Spanish (Psiquiatría infantil y adolescente en español e inglés en Los Ángeles y telemedicina en California).
-- **Care Model:** Entirely physician-led, private, unhurried outpatient care. Dr. Pena personally conducts every evaluation, therapy session, and medication follow-up—never delegating visits to an assembly-line clinic.
+- **Care Model:** Intentionally limited caseload, entirely physician-led, private outpatient care with after-school and flexible California telehealth availability. Offers comprehensive evaluations, second opinions, integrated psychotherapy, conservative medication management, safe medication simplification/deprescribing, curated Los Angeles therapist/specialist referrals, and parent workshops / school talks.
 - **Integrated Single-Provider Care:** Combines individual psychotherapy (CBT, psychodynamic, trauma-informed), parent coaching, and conservative psychopharmacology under one clinician, OR collaborates closely alongside a family's existing therapist, pediatrician, and school team.
 
 ## Core Clinical Focus Areas

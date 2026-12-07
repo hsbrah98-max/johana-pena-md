@@ -41,7 +41,7 @@
     hero_eyebrow: 'West Los Angeles y Telemedicina en California · Atención en Inglés y Español',
     hero_h1: 'Psiquiatría cálida y centrada en la familia para niños, adolescentes y <em>adultos jóvenes.</em>',
     hero_lead:
-      'Soy la Dra. Johana Pena, psiquiatra infantil y adolescente formada en UCLA. Ofrezco evaluaciones diagnósticas sin prisas, psicoterapia integrada y manejo cuidadoso de medicamentos en una práctica privada dirigida directamente por su médica para familias en Los Ángeles y en todo California.',
+      'Soy la Dra. Johana Pena, psiquiatra infantil y adolescente formada en UCLA con un número deliberadamente limitado de pacientes. Ofrezco evaluaciones sin prisas, segundas opiniones, psicoterapia integrada y manejo cuidadoso de medicamentos en West Los Angeles y por telemedicina en California, incluyendo horarios después de clases.',
     hero_cta: 'Solicitar Llamada Gratis de 15 Min',
     hero_secondary: 'Conocer mi enfoque',
     hero_chip_sub: 'Co-Jefa de Subespecialidad en UCLA Semel · Conozca a la Dra. Pena &rarr;',
@@ -62,12 +62,12 @@
     s1_h2: 'Un modelo de atención psiquiátrica más humano, sereno y deliberado.',
     s1_lead:
       'Cuando un niño o adolescente atraviesa un momento difícil, las familias rara vez necesitan una consulta apresurada o más referencias fragmentadas. Necesitan una médica que se tome el tiempo de comprender su historia completa, escuche con respeto a padres e hijos y construya un plan claro para toda la familia.',
-    p1_h3: 'Atención Privada y Directamente con Su Médica',
+    p1_h3: 'Práctica Limitada, Privada y Directamente con Su Médica',
     p1_p:
-      'Cada evaluación, sesión de terapia y consulta de seguimiento es directamente con la Dra. Pena. Su familia nunca es trasladada a una clínica masiva ni limitada a consultas de quince minutos dictadas por aseguradoras.',
-    p2_h3: 'Cuidado Integrado en Un Solo Lugar',
+      'Mantengo un cupo deliberadamente pequeño para que cada evaluación, sesión de terapia y seguimiento sea directamente con la Dra. Pena, nunca en una clínica masiva ni en citas de quince minutos dictadas por aseguradoras.',
+    p2_h3: 'Cuidado Integrado y Red Seleccionada en Los Ángeles',
     p2_p:
-      'Cuando tanto la psicoterapia como la medicación pueden ayudar, contar con una sola especialista evita la desconexión entre distintos proveedores. Si su hijo ya tiene un terapeuta de confianza, colaboro estrechamente con él.',
+      'Una sola especialista integra terapia y medicación cuando ayuda. Si se requiere apoyo adicional, conecto a cada familia con una red cuidadosamente seleccionada de terapeutas infantiles, neuropsicólogos y especialistas escolares locales.',
     p3_h3: 'Trauma, Cultura y Sistemas Familiares',
     p3_p:
       'Ningún niño crece aislado. La evaluación clínica considera el apego, el entorno escolar, la identidad, las raíces culturales y cómo el estrés o la resiliencia se transmiten entre generaciones.',
@@ -77,9 +77,9 @@
     s2_lead:
       'Atendiendo a niños (desde los 6 años), adolescentes y adultos jóvenes hasta los 26 años, junto con orientación dedicada para padres en inglés y español.',
     srv1_meta: '60–90 Min · Varias Sesiones',
-    srv1_h3: 'Evaluaciones Psiquiátricas Integrales',
+    srv1_h3: 'Evaluaciones Integrales y Segundas Opiniones',
     srv1_p:
-      'Una evaluación diagnóstica profunda que examina el desarrollo, factores médicos y de sueño, desempeño escolar, dinámica familiar y fortalezas emocionales. Para niños y adolescentes incluye sesiones separadas con padres e hijos y una devolución clara.',
+      'Evaluaciones diagnósticas profundas y segundas opiniones con estándar académico UCLA que analizan desarrollo, sueño, desempeño escolar y contexto familiar, con sesiones separadas para padres e hijos y devolución clara.',
     srv1_link: 'Cómo funciona la evaluación pediátrica &rarr;',
     srv2_meta: 'Sesiones de 45–50 Min',
     srv2_h3: 'Psicoterapia y Orientación para Padres',
@@ -87,9 +87,9 @@
       'Terapia individual basada en evidencia que integra terapia cognitivo-conductual (TCC), enfoque psicodinámico y cuidado informado en trauma, acompañada de orientación práctica para padres y trabajo familiar.',
     srv2_link: 'Enfoque en ansiedad, TOC y TDAH &rarr;',
     srv3_meta: 'Conservador y Colaborativo',
-    srv3_h3: 'Manejo Cuidadoso de Medicamentos',
+    srv3_h3: 'Medicación Cuidadosa y Simplificación Segura',
     srv3_p:
-      'Prescripción médica basada en evidencia únicamente cuando está claramente indicada. Cada decisión prioriza el desarrollo del niño, los perfiles de seguridad y las bases no farmacológicas, con seguimiento cercano.',
+      'Prescripción basada en evidencia solo cuando está claramente indicada, además de revisión cuidadosa y reducción o simplificación segura cuando un niño o adolescente toma más medicamentos de los necesarios.',
     srv3_link: 'Leer filosofía sobre medicamentos &rarr;',
     srv4_meta: 'Trabajo en Equipo',
     srv4_h3: 'Coordinación Escolar, Pediátrica y Universitaria',
@@ -138,7 +138,9 @@
     l5_span: 'Estudios Universitarios y Posgrado',
     l6_dt: 'Licencia',
     l6_strong: 'Junta Médica de California · Médica y Cirujana',
-    l6_span: 'Licencia #A189082 · NPI 1326789801',
+    l6_span: 'Licencia #A189082 · <a href="https://npiregistry.cms.hhs.gov/provider-view/1326789801" target="_blank" rel="noopener noreferrer">NPI 1326789801</a>',
+    l7_dt: 'Prensa',
+    l7_span: 'Reportaje nacional en The Washington Post sobre la trayectoria médica, fortaleza familiar y liderazgo latino de la Dra. Pena',
 
     s4_eyebrow: '04 / Cómo Comienza la Atención',
     s4_h2: 'Un comienzo claro y sin prisas en tres pasos.',
@@ -163,6 +165,16 @@
       'Para garantizar consultas amplias, comunicación directa con su médica y máxima confidencialidad sin que una aseguradora limite el tiempo ni el tratamiento, esta práctica funciona de forma <strong>privada (fuera de red / out-of-network)</strong> y no factura directamente a seguros.',
     fees_p2:
       'Los honorarios exactos se comparten con total claridad durante la llamada introductoria de 15 minutos y por escrito antes de la primera cita. Cada mes recibirá un comprobante detallado (<strong>superbill</strong>) con códigos médicos estándar para solicitar reembolso parcial si cuenta con un plan PPO.',
+    est_eyebrow: 'Estimador Interactivo PPO',
+    est_h3: 'Estime el costo neto tras reembolso de seguro PPO',
+    est_visit_lbl: 'Tipo de consulta ilustrativo',
+    est_eval: 'Evaluación (~$750)',
+    est_follow: 'Seguimiento (~$400)',
+    est_rate_lbl: 'Porcentaje fuera de red de su PPO (tras deducible)',
+    est_reimb_lbl: 'Reembolso PPO estimado',
+    est_net_lbl: 'Costo neto estimado',
+    est_disc:
+      'Rango ilustrativo de consulta privada en West LA. Los honorarios exactos se comparten en la llamada introductoria de 15 minutos; el reembolso real depende del monto aprobado y deducible de su plan PPO.',
     gfe_h3: 'Estimación de Buena Fe (Ley No Surprises Act)',
     gfe_p:
       'Bajo la ley federal, los pacientes sin seguro o que eligen atención privada tienen derecho a recibir una Estimación de Buena Fe por escrito explicando los costos esperados antes de iniciar. <a href="privacy.html#gfe">Leer aviso completo</a>.',
@@ -186,12 +198,12 @@
     s6_lead:
       'Gran parte de mi práctica crece a través de relaciones directas con pediatras, psicólogos infantiles, LMFTs, LCSWs, terapeutas educativos y consejeros escolares en Los Ángeles. Al referir a un paciente para claridad diagnóstica o medicación, mantengo comunicación oportuna (con autorización firmada) y respeto plenamente su vínculo terapéutico actual.',
     ref_li1:
-      '<strong>Solo medicación o cuidado integrado:</strong> Con gusto acompaño el tratamiento médico junto a su psicoterapia existente sin interrumpir el trabajo con su terapeuta de confianza.',
+      '<strong>Solo medicación, segundas opiniones o cuidado integrado:</strong> Con gusto acompaño su psicoterapia existente, o brindo claridad diagnóstica y simplificación segura de medicamentos, sin interrumpir su relación terapéutica.',
     ref_li2:
-      '<strong>Devolución diagnóstica clara:</strong> Formulación detallada que contempla desarrollo, factores médicos, superposición entre TDAH, ansiedad y trauma, y necesidades escolares.',
+      '<strong>Red curada de especialistas en Los Ángeles:</strong> Cuando una familia necesita terapia especializada en TOC/ERP, terapia de juego o evaluación neuropsicológica, la conecto con colegas locales seleccionados personalmente.',
     ref_li3:
-      '<strong>Comunicación directa entre colegas:</strong> Seleccione <em>Clínico / Pediatra Referente</em> en el formulario o escriba directamente para coordinar una breve llamada.',
-    ref_cta: 'Coordinar una referencia clínica',
+      '<strong>Talleres para padres y charlas escolares:</strong> Disponible para noches de padres, escuelas independientes y talleres comunitarios sobre ansiedad juvenil, TDAH, trauma y resiliencia en familias biculturales.',
+    ref_cta: 'Coordinar referencia o taller escolar',
     areas_eyebrow: 'Comunidades que Atendemos',
     areas_h3: 'West Los Angeles y Telemedicina en California',
     areas_p:
@@ -237,8 +249,8 @@
       'West Los Angeles (sirviendo a Brentwood, Santa Monica, Westwood, Beverly Hills y el Gran Los Ángeles)<br>Telemedicina segura en todo California',
     cd_email_dt: 'Correo Directo',
     cd_phone_dt: 'Teléfono del Consultorio',
-    cd_hours_dt: 'Horario e Idiomas',
-    cd_hours_dd: 'Solo con cita previa · Inglés y Español (Atención bilingüe)',
+    cd_hours_dt: 'Horarios e Idiomas',
+    cd_hours_dd: 'Solo con cita previa · Horarios después de clases y telemedicina flexible en CA · Inglés y Español',
     existing_title: 'Pacientes Actuales',
     existing_desc: 'Gestione citas, formularios y mensajes seguros a través del Portal de Pacientes HIPAA.',
     portal_btn: 'Portal de Pacientes',
@@ -253,7 +265,7 @@
     opt_teen: 'Adolescente (13–17)',
     opt_ya: 'Adulto Joven (18–26)',
     opt_parent: 'Consulta para Padres',
-    opt_ref: 'Clínico / Pediatra / Escuela Referente',
+    opt_ref: 'Clínico Referente / Escuela / Taller para Padres',
     form_fmt_legend: 'Modalidad preferida <span aria-hidden="true">*</span>',
     fmt_inperson: 'Presencial (LA)',
     fmt_telehealth: 'Telemedicina CA',
@@ -485,7 +497,55 @@
   }
 
   /* ------------------------------------------------------------------------
-     5. Clinician Referral Preset Shortcut
+     5. Interactive Out-of-Network PPO Reimbursement Estimator
+     ------------------------------------------------------------------------ */
+  const visitBtns = Array.from(document.querySelectorAll('[data-est-visit]'));
+  const rateBtns = Array.from(document.querySelectorAll('[data-est-rate]'));
+  const reimbValEl = document.getElementById('est-reimb-val');
+  const netValEl = document.getElementById('est-net-val');
+
+  if (visitBtns.length && rateBtns.length && reimbValEl && netValEl) {
+    const feesMap = { eval: 750, followup: 400 };
+    let selectedVisit = 'eval';
+    let selectedRate = 0.7;
+
+    const renderEstimate = () => {
+      const gross = feesMap[selectedVisit] || 750;
+      const reimb = Math.round(gross * selectedRate);
+      const net = gross - reimb;
+      reimbValEl.textContent = `$${reimb}`;
+      netValEl.textContent = `$${net}`;
+    };
+
+    visitBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        selectedVisit = btn.getAttribute('data-est-visit');
+        visitBtns.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-pressed', String(active));
+        });
+        renderEstimate();
+      });
+    });
+
+    rateBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        selectedRate = parseFloat(btn.getAttribute('data-est-rate')) || 0.7;
+        rateBtns.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-pressed', String(active));
+        });
+        renderEstimate();
+      });
+    });
+
+    renderEstimate();
+  }
+
+  /* ------------------------------------------------------------------------
+     6. Clinician Referral Preset Shortcut
      ------------------------------------------------------------------------ */
   document.querySelectorAll('[data-preset-group]').forEach((trigger) => {
     trigger.addEventListener('click', () => {

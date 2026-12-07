@@ -1139,6 +1139,108 @@ dialog.nav-dialog::backdrop {
   line-height: 1.6;
 }
 
+/* Interactive PPO Reimbursement Estimator */
+.ppo-estimator {
+  margin-block: 1.85rem 1.5rem;
+  padding: 1.5rem 1.65rem;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-soft);
+}
+
+.ppo-estimator h3 {
+  font-size: 1.32rem;
+  margin-block-end: 1.15rem;
+}
+
+.est-controls {
+  display: grid;
+  gap: 1.1rem;
+  margin-block-end: 1.25rem;
+}
+
+.est-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  margin-block-end: 0.5rem;
+}
+
+.est-pills {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.est-pills-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.est-pill {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 500;
+  min-block-size: 44px;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  color: var(--ink);
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.est-pill:hover {
+  border-color: var(--accent);
+}
+
+.est-pill.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--surface);
+}
+
+.est-results {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 1rem 1.15rem;
+  background: var(--bg);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm);
+  margin-block-end: 0.9rem;
+}
+
+.est-res-label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-block-end: 0.2rem;
+}
+
+.est-results strong {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+.est-results strong.est-net-accent {
+  color: var(--accent);
+}
+
+.est-disclaimer {
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--ink-muted);
+}
+
 .ppo-card {
   background: var(--surface);
   border: 1px solid var(--rule);
